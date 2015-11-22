@@ -1,6 +1,6 @@
-Currently MicroBus only support an in memory data store for sagas. 
+Currently MicroBus only support an in memory data store for Sagas. 
 
-	var builder = new ContainerBuilder();
+Register the Saga
 
 	var container = builder
 		.RegisterSagas()
@@ -10,6 +10,8 @@ Currently MicroBus only support an in memory data store for sagas.
 			.AddSagaFinder<FinderC>()
 		))
 		.Build();
+
+Create the Saga finders, these lookup the Saga based on the message received.
 
         public class FinderA : ISagaFinder<TestSaga, SagaStartingAEvent>
 	{
@@ -26,7 +28,7 @@ Currently MicroBus only support an in memory data store for sagas.
 		}
 	}
 
-	var bus = container.Resolve<IMicroBus>();
+Send the messages to MicroBus
 
 	await bus.Publish(new SagaStartingAEvent() { Identifier = id });
 
