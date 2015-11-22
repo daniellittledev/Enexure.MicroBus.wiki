@@ -1,13 +1,13 @@
 # MicroBus
 
-# Commands
+## Commands
 
-bus.Send(new Command());
+    bus.Send(new Command());
 
-# Events
+## Events
 
-bus.Publish(new Event());
+    bus.Publish(new Event());
 
-# Queries
+## Queries
 
-bus.Query(new Query());
+    bus.Query(new Query());
