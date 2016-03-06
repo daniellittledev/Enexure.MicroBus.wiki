@@ -7,6 +7,8 @@ A typical implementation does the following:
 3. The inner handler (asynchronously) returns a result.
 4. Process the result and return it to the caller.
 
+Here's an example of what that looks like in code.
+
     public class SomeInterceptor : IInterceptor
     {
         public async Task<IReadOnlyCollection<object>> Handle(IInterceptorChain next, object message)
