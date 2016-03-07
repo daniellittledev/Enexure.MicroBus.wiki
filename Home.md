@@ -4,7 +4,7 @@ MicroBus is a simple in process mediator for .NET
 
 > PM> Install-Package Enexure.MicroBus.Autofac
 
-I wanted a super simple mediator built in support for interceptors that's easy to use and configure.
+I wanted a super simple mediator built in support for global handlers that's easy to use and configure.
 
 ## Usage
 
