@@ -28,7 +28,7 @@
 
     class TestQuery : IQuery<TestQuery, TestResult> { }
     
-    class TestQueryHandler : ICommandHandler<TestQuery>
+    class TestQueryHandler : IQueryHandler<TestQuery, TestResult>
     {
         public async Task<TestResult> Handle(TestQuery testQuery)
         {
